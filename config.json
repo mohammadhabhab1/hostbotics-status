@@ -1,0 +1,12 @@
+{
+  "title": "HostBotics Status",
+  "siteUrl": "https://status.hostbotics.net",
+  "brandUrl": "https://hostbotics.net/",
+  "logo": "https://hostbotics.net/img/hostbotics-logo.png",
+  "supportUrl": "https://client.hostbotics.net/",
+  "components": [
+    { "id": "website", "name": "Website", "description": "hostbotics.net", "url": "https://hostbotics.net/", "keyword": "HostBotics" },
+    { "id": "client-area", "name": "Client area and billing", "description": "client.hostbotics.net", "url": "https://client.hostbotics.net/" },
+    { "id": "ordering", "name": "Ordering", "description": "Order pages and checkout", "url": "https://client.hostbotics.net/?cmd=cart" }
+  ]
+}

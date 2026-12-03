@@ -1,0 +1,43 @@
+# Checks HostBotics services every 5 minutes and publishes status.hostbotics.net (GitHub Pages, branch gh-pages).
+# The gh-pages branch is rewritten as a single commit on every run, so the repository stays small.
+name: Status checks
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: status
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Load the published state
+        run: |
+          mkdir -p site
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null; then
+            git fetch --depth=1 origin gh-pages
+            git --work-tree=site checkout origin/gh-pages -- .
+            git reset -q
+          fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run checks and build the page
+        run: node check.mjs
+      - name: Publish
+        run: |
+          cd site
+          git init -q -b gh-pages
+          git config user.name "HostBotics Status"
+          git config user.email "support@hostbotics.net"
+          git add -A
+          git commit -q -m "Status $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages
