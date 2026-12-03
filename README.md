@@ -9,3 +9,10 @@ Public status page for HostBotics services: https://status.hostbotics.net
   (RSS feed of incidents).
 - A service is marked down when it fails twice in a row (15 seconds apart). An incident opens automatically and
   closes when the service is reachable again.
+
+## Timer
+
+GitHub's scheduled runs did not fire for this repository, so the checks are started every 5 minutes by a Cloudflare
+Worker (`cloudflare-worker.js`, deployed as `hostbotics-status-cron` with a `*/5 * * * *` cron trigger). It calls the
+workflow-dispatch API with a fine-grained token (secret `GH_TOKEN`, Actions read/write on this repository only).
+The token expires after one year: create a new one and replace the Worker secret before then.
