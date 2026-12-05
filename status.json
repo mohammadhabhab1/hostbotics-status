@@ -1,0 +1,75 @@
+{
+ "page": {
+  "name": "HostBotics Status",
+  "url": "https://status.hostbotics.net",
+  "updated": "2026-12-05T17:36:00.263Z"
+ },
+ "started": "2026-12-03T06:10:13.887Z",
+ "overall": "operational",
+ "components": {
+  "website": {
+   "name": "Website",
+   "days": {
+    "2026-12-03": {
+     "checks": 3,
+     "up": 3
+    },
+    "2026-12-04": {
+     "checks": 262,
+     "up": 262
+    },
+    "2026-12-05": {
+     "checks": 214,
+     "up": 214
+    }
+   },
+   "status": "operational",
+   "ms": 681,
+   "checked": "2026-12-05T17:36:00.263Z",
+   "uptime90": "100.000"
+  },
+  "client-area": {
+   "name": "Client area and billing",
+   "days": {
+    "2026-12-03": {
+     "checks": 3,
+     "up": 3
+    },
+    "2026-12-04": {
+     "checks": 262,
+     "up": 262
+    },
+    "2026-12-05": {
+     "checks": 214,
+     "up": 214
+    }
+   },
+   "status": "operational",
+   "ms": 932,
+   "checked": "2026-12-05T17:36:00.263Z",
+   "uptime90": "100.000"
+  },
+  "ordering": {
+   "name": "Ordering",
+   "days": {
+    "2026-12-03": {
+     "checks": 3,
+     "up": 3
+    },
+    "2026-12-04": {
+     "checks": 262,
+     "up": 262
+    },
+    "2026-12-05": {
+     "checks": 214,
+     "up": 214
+    }
+   },
+   "status": "operational",
+   "ms": 1899,
+   "checked": "2026-12-05T17:36:00.263Z",
+   "uptime90": "100.000"
+  }
+ },
+ "incidents": []
+}
