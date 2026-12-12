@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>HostBotics Status: incidents</title>
+<link>https://status.hostbotics.net/</link>
+<atom:link href="https://status.hostbotics.net/incidents.xml" rel="self" type="application/rss+xml" />
+<description>Incidents affecting HostBotics services, from automated checks every 5 minutes.</description>
+<language>en</language>
+<lastBuildDate>Sat, 12 Dec 2026 14:41:00 GMT</lastBuildDate>
+
+</channel>
+</rss>
