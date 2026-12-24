@@ -8,5 +8,15 @@
     { "id": "website", "name": "Website", "description": "hostbotics.net", "url": "https://hostbotics.net/", "keyword": "HostBotics" },
     { "id": "client-area", "name": "Client area and billing", "description": "client.hostbotics.net", "url": "https://client.hostbotics.net/" },
     { "id": "ordering", "name": "Ordering", "description": "Order pages and checkout", "url": "https://client.hostbotics.net/?cmd=cart" }
+  ],
+  "careSources": [
+    {
+      "status": "https://hostbotic.com/care/status.json",
+      "incidents": "https://hostbotic.com/care/incidents.json"
+    },
+    {
+      "status": "https://95.217.212.11/care/status.json",
+      "incidents": "https://95.217.212.11/care/incidents.json"
+    }
   ]
 }
